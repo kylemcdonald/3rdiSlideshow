@@ -15,7 +15,7 @@ pygame.init()
 pygame.mouse.set_visible(False)
 screen_info = pygame.display.Info()
 
-fullscreen = True
+fullscreen = False # True
 
 if fullscreen:
     screen_width, screen_height = screen_info.current_w, screen_info.current_h
